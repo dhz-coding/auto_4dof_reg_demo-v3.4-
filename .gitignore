@@ -1,0 +1,22 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Runtime task records, outputs & heavy point-cloud assets
+records/
+output/
+doc_assets/
+*.pcd
+*.ply
+*.las
+*.laz
+*.npz
+*.log
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
